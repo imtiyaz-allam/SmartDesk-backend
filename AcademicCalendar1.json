@@ -1,82 +1,94 @@
 [
   {
-    "day": "25/08/2025",
+    "day": "25/08/2026",
     "event": "Commencement of Bridge Courses"
   },
   {
-    "day": "15/09/2025",
+    "day": "10/09/2026 to 12/09/2026",
+    "event":"Quiz Assessment related to Bridge Courses"
+  },
+  {
+    "day": "15/09/2026",
     "event": "Commencement of Odd Semester classes"
   },
   {
-    "day": "06/10/2025 to 15/10/2025",
+    "day": "12/10/2026 to 17/10/2026",
     "event": "Conduction of 1st Quiz test"
   },
   {
-    "day": "03/11/2025 to 08/11/2025",
-    "event": "Conduction of 2nd Quiz test"
+    "day":"19/10/2026 to 24/10/2026",
+    "event":"Mid Semester Break"
   },
   {
-    "day": "12/11/2025 to 22/11/2025",
+    "day": "26/10/2026 to 06/11/2026",
     "event": "Mid Semester Examination"
   },
   {
-    "day": "15/12/2025 to 20/12/2025",
-    "event": "Conduction of 3rd Quiz test"
+    "day": "23/11/2026 to 28/11/2026",
+    "event": "Conduction of 2nd Quiz test"
   },
   {
-    "day": "29/12/2025 to 03/01/2026",
-    "event": "Odd Semester Break"
+    "day": "04/12/2026 to 06/12/2026",
+    "event": "Ideathon,Hackathon,Intra Sports"
   },
   {
-    "day": "07/01/2026",
+    "day":"07/12/2026 to 12/12/2026",
+    "event":"Conduction of 3rd Quiz test"
+  },
+  {
+    "day": "19/12/2026",
     "event": "Last Day of Odd Semester Classes"
   },
   {
-    "day": "08/01/2026 to 10/01/2026",
-    "event": "Revision Classes for End Semester Examination"
+    "day": "21/12/2026 to 02/01/2027",
+    "event": "Odd Semester Break"
   },
   {
-    "day": "14/01/2026 to 30/01/2026",
+    "day": "04/01/2027 to 16/01/2027",
     "event": "End Semester Examination"
   },
   {
-    "day": "02/02/2026",
+    "day": "18/01/2027",
     "event": "Commencement of Even Semester classes"
   },
   {
-    "day": "10/02/2026 to 17/02/2026",
+    "day": "10/02/2027 to 17/02/2027",
     "event": "Even Semester Break"
   },
   {
-    "day": "02/03/2026 to 07/03/2026",
+    "day": "22/02/2027 to 27/02/2027",
     "event": "Conduction of 1st Quiz test"
   },
   {
-    "day": "06/04/2026 to 11/04/2026",
+    "day": "15/03/2027 to 20/03/2027",
     "event": "Conduction of 2nd Quiz test"
   },
   {
-    "day": "15/04/2026 to 25/04/2026",
+    "day":"26/03/2027 to 28/03/2027",
+    "event":"Cultural and Tech Fest"
+  },
+  {
+    "day": "02/04/2027 to 10/04/2027",
     "event": "Mid Semester Examination"
   },
   {
-    "day": "04/05/2026 to 09/05/2026",
+    "day": "26/04/2027 to 01/05/2027",
     "event": "Conduction of 3rd Quiz test"
   },
   {
-    "day": "16/05/2026",
+    "day": "06/05/2027",
     "event": "Last Day of Even Semester Classes"
   },
   {
-    "day": "18/05/2026 to 20/05/2026",
+    "day": "07/05/2027 to 10/05/2027",
     "event": "Revision Classes for End Semester Examination"
   },
   {
-    "day": "21/05/2026 to 23/05/2026",
+    "day": "11/05/2027 to 13/05/2027",
     "event": "Preparatory Break for End Semester Examination"
   },
   {
-    "day": "25/05/2026 to 10/06/2026",
+    "day": "14/05/2027 to 31/05/2027",
     "event": "End Semester Examination"
   }
 ]
